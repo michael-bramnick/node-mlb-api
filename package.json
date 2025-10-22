@@ -1,0 +1,35 @@
+{
+  "name": "node-mlb-api",
+  "version": "0.0.2-6",
+  "description": "A Node.js wrapper for the new MLB Stats API",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run build && node test.js",
+    "eslint-init": "./node_modules/.bin/eslint --init",
+    "eslint": "./node_modules/.bin/eslint src/*",
+    "build": "./node_modules/.bin/flow-remove-types src/ -d lib/",
+    "prepublish": "npm run build",
+    "flow": "flow"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "keywords": ["API", "MLB", "Node", "JSON", "Sports", "Stats"],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": ""
+  },
+  "homepage": "",
+  "dependencies": {
+    "request": "^2.83.0"
+  },
+  "devDependencies": {
+    "babel-eslint": "^8.2.6",
+    "eslint": "^4.19.1",
+    "eslint-plugin-flowtype": "^2.50.0",
+    "flow-bin": "^0.78.0",
+    "flow-remove-types": "^1.2.3"
+  }
+}
